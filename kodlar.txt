@@ -1,0 +1,19 @@
+SELECT alinan_sut.musteri_kodu, alinan_sut.sut_tutar
+ FROM    alinan_sut INNER JOIN
+                    verilen_urun ON
+	 alinan_sut.musteri_kodu = verilen_urun.musteri_kodu
+
+
+
+
+
+select * from alinan_sut
+where sut_lt > (
+select avg (sut_lt) FROM alinan_sut)
+order by sut_lt desc
+
+
+
+select sut_tutar
+FROM alinan_sut
+where tarih BETWEEN '2014-12-01' AND'2014-12-30'
